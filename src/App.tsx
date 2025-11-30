@@ -1,0 +1,39 @@
+import { Toaster } from "@/components/ui/toaster";
+import { Toaster as Sonner } from "@/components/ui/sonner";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Index from "./pages/Index";
+import Success from "./pages/Success";
+import KnowledgeBot from "./pages/KnowledgeBot";
+import AgentsSuite from "./pages/AgentsSuite";
+import CompanyPolicies from "./pages/CompanyPolicies";
+import ReceptionAgentPage from "./pages/ReceptionAgentPage";
+import TaskAgent from "./pages/TaskAgent";
+import NotFound from "./pages/NotFound";
+
+const queryClient = new QueryClient();
+
+const App = () => (
+  <QueryClientProvider client={queryClient}>
+    <TooltipProvider>
+      <Toaster />
+      <Sonner />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Index />} />
+          <Route path="/success" element={<Success />} />
+          <Route path="/kb/:linkId" element={<KnowledgeBot />} />
+          <Route path="/agents/:linkId" element={<AgentsSuite />} />
+          <Route path="/reception/:linkId" element={<ReceptionAgentPage />} />
+          <Route path="/policies" element={<CompanyPolicies />} />
+          <Route path="/task-agent" element={<TaskAgent />} />
+          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </BrowserRouter>
+    </TooltipProvider>
+  </QueryClientProvider>
+);
+
+export default App;

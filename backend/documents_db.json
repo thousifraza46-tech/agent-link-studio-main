@@ -1,0 +1,17 @@
+{
+  "documents": [
+    {
+      "id": "60645857-9865-4264-982a-993f8928fc33",
+      "company_name": "string",
+      "original_filename": "Dummy_Company_Policies.pdf",
+      "stored_filename": "20251130_012917_60645857_Dummy_Company_Policies.pdf",
+      "file_path": "uploads\\20251130_012917_60645857_Dummy_Company_Policies.pdf",
+      "file_size": 3179,
+      "page_count": 1,
+      "uploaded_at": "2025-11-30T01:29:19.029652",
+      "analysis_status": "error",
+      "in_rag_db": true,
+      "added_at": "2025-11-30T01:29:19.030636"
+    }
+  ]
+}
